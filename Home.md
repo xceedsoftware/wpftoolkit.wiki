@@ -5,7 +5,7 @@
 *   [AutoSelectTextBox](https://github.com/xceedsoftware/wpftoolkit/wiki/AutoSelectTextBox)
 *   [AvalonDock](https://github.com/xceedsoftware/wpftoolkit/wiki/AvalonDock)
 *   [BusyIndicator](https://github.com/xceedsoftware/wpftoolkit/wiki/BusyIndicator)
-*   [ButtonSpinner](/wikipage?title=ButtonSpinner&referringTitle=Documentation)
+*   [ButtonSpinner](https://github.com/xceedsoftware/wpftoolkit/wiki/ButtonSpinner)
 *   [Calculator](/wikipage?title=Calculator&referringTitle=Documentation)
 *   [CalculatorUpDown](/wikipage?title=CalculatorUpDown&referringTitle=Documentation)
 *   [Charts](/wikipage?title=Charts&referringTitle=Documentation) - **Plus Edition**
