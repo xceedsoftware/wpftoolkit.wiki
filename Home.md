@@ -3,7 +3,7 @@
 # Controls
 
 *   [AutoSelectTextBox](https://github.com/xceedsoftware/wpftoolkit/wiki/AutoSelectTextBox)
-*   [AvalonDock](/wikipage?title=AvalonDock&referringTitle=Documentation)
+*   [AvalonDock](https://github.com/xceedsoftware/wpftoolkit/wiki/AvalonDock)
 *   [BusyIndicator](/wikipage?title=BusyIndicator&referringTitle=Documentation)
 *   [ButtonSpinner](/wikipage?title=ButtonSpinner&referringTitle=Documentation)
 *   [Calculator](/wikipage?title=Calculator&referringTitle=Documentation)
