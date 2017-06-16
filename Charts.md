@@ -11,14 +11,14 @@ The Chart control is designed to display rich, flexible, configurable and extend
 
 ![](Charts_chart.jpg)
 
-## Properties
+### Properties
 | Property | Description |
 | --- | --- |
 | Areas | Gets list of Area |
 | Legend | Gets or sets Chart Legend. |
 | ShowLegend | Gets or sets if chart legend is visible. |
 
-## Events
+### Events
 | Event | Description |
 | --- | --- |
 | SeriesChanged | Raised when Series list in any Area is changed. |
