@@ -32,7 +32,7 @@ You can wrap any element by placing it inside the content area of the ButtonSpin
         }
 ```
 
-## Properties
+### Properties
 | Property | Description |
 | --- | --- |
 | AllowSpin | Gets or sets a value indicating whether the spinner buttons are enabled. |
@@ -40,7 +40,7 @@ You can wrap any element by placing it inside the content area of the ButtonSpin
 | ShowButtonSpinner | Gets or sets a value indicating whether the ButtonSpinner is visible. |
 | ValidSpinDirection | Gets or sets the valid direction for the Spinner (None, Increase or Decrease). By default, Increase or Decrease. (Inherited from Spinner) |
 
-## Events
+### Events
 | Event | Description |
 | --- | --- |
 | Spin | Raised when spinning is initiated by the end-user. (Inherited from Spinner) |
