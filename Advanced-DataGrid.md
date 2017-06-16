@@ -47,7 +47,7 @@ The CardView and CompactCardView classes provide card-view layouts for the data 
 
 The Cardflow™ 3D view, which is represented by the CardflowView3D class, provides a 3-dimensional card-view layout for the data items in a grid and allows various card "surfaces" to display data using customized, theme-defined surface configurations.
 
-![](Advanced-DataGrid_cardflowview3D.png)
+![](Advanced-DataGrid-cardflowview3D.png)
 
 ### Filter Row
 
