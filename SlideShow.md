@@ -1,4 +1,4 @@
-# SlideShow Plus
+# SlideShow
 _Only available in the Plus Edition_
 
 Derives from ItemsControl
