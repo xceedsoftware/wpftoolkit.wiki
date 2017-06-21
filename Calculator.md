@@ -3,7 +3,7 @@ Derives from Control
 
 The Calculator is a control used for performing mathematical calculations.
 
-![](Calculator_calculator.jpg)
+[[Calculator_calculator.jpg]]
 
 ### Features
 * Basic Math Functions
@@ -12,7 +12,7 @@ The Calculator is a control used for performing mathematical calculations.
 	* Store
 	* Recall
 	* Add (M+)
-	* Subract (M-)
+	* Subtract (M-)
 * Mouse and Keyboard support
 
 ### Properties
