@@ -1,7 +1,7 @@
 # RichTextBoxFormatBar
 Derives from Control
 
-The RichTextBoxFormatBar is a contextual formtting toolbar that mimics the behavior of the Microsoft Office 2010 formatting bar.  It can be attached to any Richtextbox control by using the RichTextBoxFormatBarManager.  You can even create your own formatting bar and use it instead, but still have all the functionality the RichTextboxFormatBarManager provides.
+The RichTextBoxFormatBar is a contextual formatting toolbar that mimics the behavior of the Microsoft Office 2010 formatting bar.  It can be attached to any Richtextbox control by using the RichTextBoxFormatBarManager.  You can even create your own formatting bar and use it instead, but still have all the functionality the RichTextboxFormatBarManager provides.
 
 * [Behavior](#behavior)
 * [Usage](#usage)
@@ -10,16 +10,14 @@ The RichTextBoxFormatBar is a contextual formtting toolbar that mimics the behav
 * [Methods](#methods)
 
 ### Behavior
-
 [[RichTextBoxFormatBar_richtextformatbar_detailed_updated.jpg]]
 
 The RichTextBoxFormatBar is a contextual text formatting toolbar that will apply text transformations to the selected text of a RichTextBox control.  When the user is in the process of a selection, the RichTextBoxFormatBar will appear when the mouse is released after the selection.  The RichTextBoxFormatBar will also appear during the last click of a "double-click" selection.  While the RichTextFormatBar is shown, you may click on any number of text transformations to be applied to the selected text.  When done, you may click anywhere else in the RichTextBox control or move your mouse outside of the RichTextBox control to hide the RichTextBoxFormatBar.  You can also drag the RichTextBoxFormatBar to a different position if it shows in a position that is not desired by clicking and holding on the drag thumb and moving your mouse to the desired location.
 
 ### Usage
-
 [[RichTextBoxFormatBar_richtextformatbar_in_richtextbox.jpg]]
 
-You can add the RichTextBoxFormatBar to either the toolkit's RichTextBox or the default Windows RichTextBox.  This is done by using the RichTextBoxFormatBarManager.  You simply set the RichTextBoxFormatBarManager.FormatBar property to the desired IRichTextBoxFormatBar instance.  The following snippet addsthe RichTextBoxFormatBar to the Entended WPF Toolit's RichTextBox.
+You can add the RichTextBoxFormatBar to either the toolkit's RichTextBox or the default Windows RichTextBox.  This is done by using the RichTextBoxFormatBarManager.  You simply set the RichTextBoxFormatBarManager.FormatBar property to the desired IRichTextBoxFormatBar instance.  The following snippet addsthe RichTextBoxFormatBar to the Extended WPF Toolit's RichTextBox.
 
 ```
 <xctk:RichTextBox>
@@ -29,7 +27,7 @@ You can add the RichTextBoxFormatBar to either the toolkit's RichTextBox or the 
 </xctk:RichTextBox>
 ```
 
-The following snippet addsthe RichTextBoxFormatBar to the default Windows RichTextBox.
+The following snippet adds the RichTextBoxFormatBar to the default Windows RichTextBox.
 
 ```
 <RichTextBox>
