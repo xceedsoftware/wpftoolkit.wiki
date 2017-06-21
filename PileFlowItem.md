@@ -1,7 +1,7 @@
 # PileFlowItem
 _Only available in the Plus Edition_
 
-Used as wrapper to FrameworkElement to display it in PileFlowPanel.
+Used as wrapper to FrameworkElement to display it in [[PileFlowPanel]].
 
 ### Properties
 | Property | Description |
