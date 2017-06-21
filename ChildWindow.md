@@ -10,7 +10,8 @@ The WindowContainer derives from Canvas and positions its children according to 
 When no Width and Height are specified in the WindowContainer, its DesiredSize will be the size of its biggest child.
 
 Show the dialog by calling ChildWindow.Show or by setting the ChildWindow.WindowState property.
-![](ChildWindow_childwindow.jpg)
+
+[[ChildWindow_childwindow.jpg]]
 
 ```
 <xctk:WindowContainer>
