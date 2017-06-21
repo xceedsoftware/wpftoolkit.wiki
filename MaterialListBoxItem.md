@@ -5,7 +5,7 @@ Derives from ListBoxItem
 
 The MaterialListBoxItem represents a ListBoxItem control that uses the material colors and animations.
 
-## Properties
+### Properties
 | Property | Description |
 | --- | --- |
 | InkEffectBrush | Gets or sets the brush to use for the ink effect when the listbox item is selected. |
