@@ -3,7 +3,7 @@ _Only available in the Plus Edition_
 
 Derives from AnimationPanel
 
-Exactly like WPF's native StackPanel, except this panel can animate its children and be used inside SwitchPanel.
+Exactly like WPF's native StackPanel, except this panel can animate its children and be used inside [[SwitchPanel]].
 
 [[StackPanel_stackpanel.jpg]]
 
