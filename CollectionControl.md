@@ -3,7 +3,7 @@ Derives from Control
 
 Provides a user interface that can edit types of collections.
 
-![](CollectionControl_collectioneditor.jpg)
+[[CollectionControl_collectioneditor.jpg]]
 
 ### Properties
 | Property | Description |
@@ -13,7 +13,7 @@ Provides a user interface that can edit types of collections.
 | ItemsSource | Gets or sets a list used to generate the content of the CollectionControl. |
 | ItemsSourceType | Gets or sets the type of ItemsSource. |
 | NewItemTypes | Gets or sets a list of custom item types that appear in the Add ListBox. |
-| PropertyGrid | Gets the PropertyGrid associated with the CollectionControl. Users will be able to be notifyed on a PropertyGrid.PropertyValueChanged event. |
+| PropertyGrid | Gets the PropertyGrid associated with the CollectionControl. Users will be able to be notified on a PropertyGrid.PropertyValueChanged event. |
 | SelectedItem | Gets or sets the currently selected item. |
 
 ### Events
