@@ -3,7 +3,7 @@ _Only available in the Plus Edition_
 
 Derives from Control
 
-Used to display content with nice reflection in PileFlowPanel.
+Used to display content with nice reflection in [[PileFlowPanel]].
 
 ### Properties
 | Property | Description |
