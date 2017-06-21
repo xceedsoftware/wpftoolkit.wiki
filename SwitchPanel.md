@@ -41,7 +41,7 @@ SwitchPanel allows you to switch between panels with the same children on the fl
 | ExitAnimator | Gets or sets the ExitAnimator property. This dependency property indicates the default animator that will be used by panels within the Layouts collection that do not explicitly specify their own ExitAnimator value. |
 | ExtentHeight | Gets the extent height. |
 | ExtentWidth | Gets the extent width. |
-| HorizontalOffset | Gets the horizontal offsett. |
+| HorizontalOffset | Gets the horizontal offset. |
 | LayoutAnimationRate | Gets or sets the LayoutAnimationRate property. This dependency property indicates the default animation rate that will be used by panels within the Layouts collection that do not explicitly specify their own LayoutAnimationRate value. |
 | LayoutAnimator | Gets or sets the LayoutAnimator property. This dependency property indicates the default layout animator that will be used by panels within the Layouts collection that do not explicitly specify their own LayoutAnimator value. |
 | Layouts | Gets the Layouts property. This dependency property contains a collection of SwitchablePanel objects that represent the different layouts available within the SwitchPanel. |
