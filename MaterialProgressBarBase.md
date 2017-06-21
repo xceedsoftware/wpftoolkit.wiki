@@ -1,7 +1,7 @@
 # MaterialProgressBarBase
 _Only available in the Plus Edition_
 
-Derives from ProgressBar.
+Derives from ProgressBar
 
 The MaterialProgressBar is the base class for the progress bar controls that use the material colors and animations.
 
