@@ -27,7 +27,7 @@ Represents an axis.
 | ShowTicks | Gets or sets the visibility of ticks. |
 | ShowTickLabels | Gets or sets the visibility of tick labels. |
 | ShowAxisLabel | Gets or sets the visibility of the axis label. |
-| Reversed | Gets or sets indicator of the axis revertion. |
+| Reversed | Gets or sets if the axis is reversed. |
 | Range | Gets or sets range of the axis. |
 | GridTemplate | Gets or sets data template for grid lines representation. |
 | TickTemplate | Gets or sets data template for ticks representation. |
