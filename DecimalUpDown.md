@@ -72,7 +72,7 @@ You can provide a **Watermark** to show text in place of a NULL **Value**.
 | CultureInfo | Gets or sets the current CultureInfo. (Inherited from InputBase) |
 | DefaultValue | Gets or sets the value to use when the **Value** is null and an increment/decrement operation is performed. (Inherited from UpDownBase) |
 | DisplayDefaultValueOnEmptyText | Gets or sets if the defaultValue should be displayed when the Text is empty. (Inherited from UpDownBase) |
-| FormatString | Gets or sets the dispaly format of the **Value**. |
+| FormatString | Gets or sets the display format of the **Value**. |
 | Increment | Gets or sets the amount in which to increment the value. (Inherited from NumericUpDown) |
 | IsReadOnly | Gets or sets if the control is read only. (Inherited from InputBase) |
 | Maximum | Gets or sets the maximum allowed value. (Inherited from UpDownBase) |
@@ -85,7 +85,7 @@ You can provide a **Watermark** to show text in place of a NULL **Value**.
 | UpdateValueOnEnterKey | Gets or sets a value indicating whether the synchronization between "Value" and "Text" should be done only on the Enter key press (and lost focus). (Inherited from UpDownBase) |
 | Value | Gets or sets the numeric value. (Inherited from UpDownBase) |
 | Watermark | Gets or sets the object to use as a watermark if the **Value** is null. (Inherited from InputBase) |
-| WatermarkTemplate| Gets or sets the DatTemplate to use for the **Watermark**. (Inherited from InputBase) |
+| WatermarkTemplate| Gets or sets the DataTemplate to use for the **Watermark**. (Inherited from InputBase) |
 
 ### Events
 | Event | Description |
