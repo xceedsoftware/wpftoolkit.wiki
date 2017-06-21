@@ -53,7 +53,7 @@ See the ListBox sample in the LiveExplorer application for examples.
 | IDropTargetDragEnter | Raised when a drag operation enters an IDropTarget. |
 | IDropTargetDragLeave | Raised when a drag operation leaves an IDropTarget. |
 | IDropTargetDragOver | Raised when a drag operation hover over an IDropTarget. |
-| IDropTargetDrop | Raised when a drag operation sucessfully drops on an IDropTarget. |
+| IDropTargetDrop | Raised when a drag operation successfully drops on an IDropTarget. |
 | PropertyChanged | Raised when the value of a property is changed. |
 | SelectionChanged | Raised when the selection is changed. |
 
