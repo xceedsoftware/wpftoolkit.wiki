@@ -3,7 +3,7 @@ _Only available in the Plus Edition_
 
 Derives from Panel
 
-PileFlowPanel contains PileFlowItem objects ("flow items"). A [[PileFlowItem]] is responsible for animating its element and can contain any FrameworkElement-derived class.
+PileFlowPanel contains [[PileFlowItem]] objects ("flow items"). A PileFlowItem is responsible for animating its element and can contain any FrameworkElement-derived class.
 
 The [[PileFlowCard]] class is used for displaying content with an optional mirror-like reflection in the PileFlowPanel beneath the content; this class is used in XAML to add elements to PileFlowPanel.
 
