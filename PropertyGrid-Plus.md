@@ -4,11 +4,13 @@ Derives from Control
 A version of the [[PropertyGrid]] with 15 additional Features:
 
 **1) Custom Properties**
+
 Create PropertyItems by specifying their characteristics (DisplayName, Value, Category, Description, Editor…). These CustomPropertyItems should be added to the PropertyGrid.Properties collection. The PropertyGrid will then display this collection of custom properties. The display of each property can be individually controlled.
 
 * LiveExplorer sample : PropertyGrid/Using a CustomList/CustomProperties
 
 **2) DefinitionKey Attribute (For Editors)**
+
 The DefinitionKey attribute can be assigned to properties of your selected object to define which EditorDefinition to be applied to the property. As an alternative to the Editor attribute, this allows you separate the UI-specific code from your business model code. It can also be used to specify a specific default editor when a property type does not resolve to a valid editor (e.g., Object).
 
 In the following example, the properties FirstName and LastName will use a TextEditor.
@@ -26,9 +28,11 @@ In the following example, the properties FirstName and LastName will use a TextE
 * LiveExplorer sample : PropertyGrid/UsingSelectedObjects/DefinitionKeyAttribute
 
 **3) Expandable properties when multiple objects are selected**
+
 Expandable properties will work when using multi-selected object in a PropertGrid. The selectedObjects must have common expandable properties.
 
 **4) Ability to collapse specific categories with a given class attribute**
+
 You can use the ExpandedCategory attribute to make a specific category Collapsed or Expanded by default.
 
 In the following example, the Category “Connections” is Collapsed by default.
@@ -49,6 +53,7 @@ In the following example, the Category “Connections” is Collapsed by default
 * LiveExplorer sample : PropertyGrid/UsingSelectedObjects/UsingAttributes
 
 **5) Attributes for localization**
+
 LocalizedDisplayName, LocalizedDescription, LocalizedCategory: Theses attributes allow to easily localize the DisplayName, Description, and Category attributes values using standard Resx resource files.
 
 ```
@@ -65,9 +70,11 @@ LocalizedDisplayName, LocalizedDescription, LocalizedCategory: Theses attributes
 * LiveExplorer sample : PropertyGrid/UsingSelectedObjects/Localization
 
 **6) Override property's editor definitions**
+
 The EditorDefinition classes can be overridden to fits your needs.
 
 **7) PropertiesSource string collections are editable**
+
 When setting the PropertiesSource or Properties property, you can provide your own data to be displayed in the PropertyGrid. This allows you to easily insert and remove properties at runtime. The usage scheme is similar to the one used for the standard ItemsControl.
 
 The following example uses the MyData object to create a collection of 2 properties to fill the PropertyGrid.
@@ -98,30 +105,37 @@ The following example uses the MyData object to create a collection of 2 propert
 * LiveExplorer sample : PropertyGrid/Using a CustomList
 
 **8) List source for properties added**
+
 Same as 7. A list or collection can be provided to the PropertyGrid using its PropertiesSource property.
 
 **9) Multi-Selected Objects**
+
 When many objects are assigned to a PropertyGrid, the PropertyGrid will show all the common properties so that they can be changed simultaneously on each object.
 
 * LiveExplorer sample : PropertyGrid/UwingSelectedObject/Multi-Selected Objects
 
 **10) Custom properties list**
+
 CustomPropertyItems can be added to the PropertyGrid.Properties like in point 1.
 A list of CustomProperties can be passed to the PropertyGrid.PropertiesSource like in point 7.
 
 **11) within the PropertyGrid.SelectedObjects collection**
+
 The Validation of wrong inputs will be done when using Multi-Selected Objects on a PropertyGrid.
 
 **12) Category ordering without attributes**
+
 You can set the category ordering without having to add CategoryOrderAttributes to selected objects.
 
 **13) Validation display for multi-selected objects**
+
 When using multiple selected objects, the validation red border will now be displayed on invalid input.
-When a wrong value is typed in a propertyGrid having muli-selected objects, the red border will appear around the propertyItem in the PropertyGrid.
+When a wrong value is typed in a propertyGrid having multi-selected objects, the red border will appear around the propertyItem in the PropertyGrid.
 
 * Live Explorer sample : PropertyGrid/Using SelectedObject/Multi-Selected Objects
 
 **14) DependsOn Attribute**
+
 The "DependsOn" attribute can be placed over any property of the PropertyGrid's selected object. A list of strings can be passed to the "DependsOn" attribute. The properties with this attribute will have their editor re-evaluated when the properties listed in the "DependsOn" attribute are modified.
 
 In the following example, the property "FirstName" has its own editor. If the properties "IsMale" or "LastName" are modified, the editor of property "FirstName" will be re-evaluated. This allows a user to modify the editor to change its background, ItemsSource, or create a new editor.
@@ -145,6 +159,7 @@ It is also possible to have different properties with the same "DependsOn". Here
 ```
 
 **15) FilePicker editor**
+
 You can use the FilePicker editor to select files in the Property grid.
 
 ### Properties
@@ -152,7 +167,7 @@ You can use the FilePicker editor to select files in the Property grid.
 | --- | --- |
 | * | All the Properties from [[PropertyGrid]] |
 | CategoryDefinition.IsBrowsable | Gets or sets a value indicating whether the category and its properties will be shown in the property grid. |
-| CategoryDefinitions | Gets or sets the CategoryDefinition collection sed to set the categories. |
+| CategoryDefinitions | Gets or sets the CategoryDefinition collection to set the categories. |
 | CategoryGroupDefinitions | Gets or sets the GroupDescription to be applied on the source items in order to define the groups when the PropertyGrid is Categorized. |
 | IsMiscCategoryLabelHidden | Gets or sets a value indicating whether the "Misc" category expander should be hidden. |
 | PropertyNameBinding | Gets or sets the Binding to be used on the property's underlying item to get the name of the property to display. |
