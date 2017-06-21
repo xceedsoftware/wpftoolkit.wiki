@@ -3,7 +3,7 @@ Derives from Window
 
 Provides a dialog containing a collection editor.
 
-![](CollectionControlDialog_collectioncontroldialog.jpg)
+[[CollectionControlDialog_collectioncontroldialog.jpg]]
 
 ### Properties
 | Property | Description |
