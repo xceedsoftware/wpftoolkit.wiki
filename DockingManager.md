@@ -35,7 +35,7 @@ The core control of [[AvalonDock]].
 | GridSplitterHeight | Gets or sets the height of grid splitters. |
 | GridSplitterWidth | Gets or sets the width of grid splitters. |
 | IconContentTemplate | Gets or sets the data template to use on the icon extracted from the layout model. |
-| IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the datatamplate for content icons. |
+| IconContentTemplateSelector | Gets or sets the data template selector to use when selecting the data template for content icons. |
 | Layout | Gets or sets the root of the layout tree. |
 | LayoutItemContainerStyle | Gets or sets the style to apply to LayoutDocumentItem objects. |
 | LayoutItemContainerStyleSelector | Gets or sets the style selector of LayoutDocumentItemStyle. |
