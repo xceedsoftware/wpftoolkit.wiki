@@ -1,7 +1,7 @@
 # LayoutDocumentPane
 Derives from Xceed.Wpf.AvalonDock.Layout.LayoutPositionableGroup<LayoutContent>
 
-Represents a layout element that contains a collection of [[LayoutDocument]] obiects.
+Represents a layout element that contains a collection of [[LayoutDocument]] objects.
 
 ### Properties
 | Property | Description |
