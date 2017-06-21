@@ -1,7 +1,7 @@
 # LayoutPanel
 Derives from Xceed.Wpf.AvalonDock.Layout.LayoutPositionableGroup<ILayoutPanelElement>
 
-Represents a panel that arranges child panes (e.g., LayoutAnchorablePane and  LayoutDocumentPane), which in turn contain the actual content (that is, LayoutAnchorable or LayoutDocument elements), using a specified Orientation and adding a resizer between them.
+Represents a panel that arranges child panes (e.g., [[LayoutAnchorablePane]] and [[LayoutDocumentPane]]), which in turn contain the actual content (that is, [[LayoutAnchorable]] or [[LayoutDocument]] elements), using a specified Orientation and adding a resizer between them.
 
 ### Properties
 | Property | Description |
