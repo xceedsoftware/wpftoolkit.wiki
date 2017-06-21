@@ -1,11 +1,11 @@
 # CheckListBox
 Derives from Xceed.Wpf.Toolkit.Primitives.Selector
 
-The CheckListBox control is a ListBox in which each item is represented with a CheckBox. The CheckBox.IsSelected can be data bound using the SelectedMemberPath property. The CheckListBox also provides a Command property which will execute everytime an item is checked/unchecked. The CommandParameter is the recently checked/unchecked item.
+The CheckListBox control is a ListBox in which each item is represented with a CheckBox. The CheckBox.IsSelected can be data bound using the SelectedMemberPath property. The CheckListBox also provides a Command property which will execute every time an item is checked/unchecked. The CommandParameter is the recently checked/unchecked item.
 
 NOTE: As of v1.6.0, this control derives from Selector.
 
-![](CheckListBox_checklistbox.jpg)
+[[CheckListBox_checklistbox.jpg]]
 
 ```
          <xctk:CheckListBox x:Name="_listBox" 
