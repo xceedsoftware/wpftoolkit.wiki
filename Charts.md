@@ -9,7 +9,7 @@ The Chart control is designed to display rich, flexible, configurable and extend
 	* [[Series]]
 	* [[Axis]]
 
-![](Charts_chart.jpg)
+[[Charts_chart.jpg]]
 
 ### Properties
 | Property | Description |
