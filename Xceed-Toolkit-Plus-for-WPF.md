@@ -1,5 +1,11 @@
-<h2>Compare Extended WPF Toolkit Editions</h2>
-<p>The free, open source <strong>Community Edition</strong> is provided here on CodePlex under the Microsoft Public License and without technical support. The <strong><a title="Xceed Toolkit Plus for WPF" href="https://xceed.com/xceed-toolkit-plus-for-wpf/">Plus Edition</a></strong>&nbsp;is at least one release ahead, adds additional controls and features, and if you get the 1-year subscription, includes technical support and updates. There is also&nbsp;<a title="Xceed Business Suite for WPF home page" href="https://xceed.com/xceed-business-suite-for-wpf/">Xceed Business Suite for WPF</a>&nbsp;which adds the&nbsp;full-featured version of the industry's best datagrid: <a title="Xceed DataGrid for WPF" href="https://xceed.com/xceed-datagrid-for-wpf"> Xceed DataGrid for WPF</a>.</p>
+<br>
+<img src="https://user-images.githubusercontent.com/21266763/28039379-1700619e-6590-11e7-9036-dfde928aef05.png" width="582">
+<br>
+<h2>Get more controls, features, and updates.</h2>
+<p>The free, open source Extended WPF Toolkit is updated multiple times a year and is widely used. For professional developers that need the latest and greatest, and want to have the most complete set of controls and features possible, <a href="https://xceed.com/xceed-toolkit-plus-for-wpf">Xceed Toolkit Plus for WPF</a> is the upgrade to get.
+
+Also known as the <strong>Plus Edition</strong>, Xceed Toolkit Plus for WPF is at least one release ahead, adds additional controls and features, and if you get the 1-year subscription, includes technical support and updates. For developers that want the ultimate datagrid control for WPF, which is a highly feature rich version of the one provided in Extended WPF Toolkit, there's <a title="Xceed Business Suite for WPF home page" href="https://xceed.com/xceed-business-suite-for-wpf/">Xceed Business Suite for WPF</a>. 
+
 <p><a title="Xceed Toolkit Plus for WPF (Shop)" href="https://xceed.com/product/xceed-toolkit-plus-for-wpf"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=wpftoolkit&amp;DownloadId=903845" alt="Buy Now (Limited Time)" width="241" height="60" /></a>&nbsp;</p>
 <p>Here is a detailed table with the features in each edition:&nbsp;</p>
 <table style="height: 279px;" width="609">
