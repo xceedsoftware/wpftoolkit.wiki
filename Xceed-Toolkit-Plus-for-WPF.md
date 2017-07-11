@@ -95,7 +95,7 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Plus Edition&nbsp; PropertyGrid & other controls</td>
+<td>&nbsp;Plus Edition PropertyGrid & other controls</td>
 <td style="text-align: center;"><strong>&nbsp;</strong></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
