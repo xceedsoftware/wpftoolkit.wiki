@@ -1,4 +1,6 @@
-## <a id="Community280"></a>v2.8.0 Community Edition (May 6, 2016)
+## <a id="Community280"></a>v2.8.0
+
+_Released May 6, 2016._
 
 **23 bug fixes and improvements**
 
@@ -32,7 +34,7 @@ _Shipped to registered users of the Plus Edition on Sept. 14, 2015._
 
 **A total of 29 bug fixes and improvements**
 
-* 23 bug fixes and improvements from the Community Edition listed above, plus 6 more listed here.
+* 23 bug fixes and improvements from the free release listed above, plus 6 more listed here.
 * In ListBox, Grouping a ListBox with an enum type property and selecting an item will now add the selected items in the SelectedItems collection.
 * In ListBox, filtering a ListBox with a predicate defined through the ListBox.Filter event will now be considered in the SelectedItems.
 * In ListBox, a filtered listbox using grouping will now return the correct SelectedItems by applying the Filter.
