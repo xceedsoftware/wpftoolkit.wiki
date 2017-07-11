@@ -611,7 +611,7 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td><strong>&nbsp;ChildWindow, MessageBox, ChildWindow Plus</strong></td>
+<td><strong>&nbsp;ChildWindow, MsgBox, ChildWindow Plus</strong></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
