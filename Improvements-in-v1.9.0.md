@@ -2,7 +2,7 @@
 
 **70 new improvements**
 
-* When [PropertyGrid].IsEnabled property is set to False, all properties will now appear grayed out.
+* When [[PropertyGrid]].IsEnabled property is set to False, all properties will now appear grayed out.
 * The magnified element in the [Magnifier] control is no longer offset when it is not the first element of its parent Panel.
 * The RichTextBox will now fade out as the cursor moves away from the selected text. Moving the mouse slightly beyond the RichTextBoxFormat will no longer close the format bar.
 * On UpDownBase.InputValidationError event, you can now set the "ThrowException" property to true to  refuse any invalid input.
