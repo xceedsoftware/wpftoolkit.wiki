@@ -1,5 +1,4 @@
 <div class="wikidoc">
-
 ## Controls
 
 *   [[AutoSelectTextBox]]
