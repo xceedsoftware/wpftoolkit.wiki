@@ -1,4 +1,4 @@
-## <a id="Community300"></a>v3.0.0 Community Edition
+## <a id="Community300"></a>v3.0.0
 
 _Released December 13, 2016._
 
@@ -44,11 +44,11 @@ _Released to registered users of the Plus Edition on April 5, 2016._
 **New controls**
 
 * MultiCalendar control. Lets you present and allow date selections on multiple calendars positioned in any number of rows and columns. (Plus Only)
-* The WatermarkPasswordBox control from the Community Edition listed above.
+* The WatermarkPasswordBox control from the free release listed above.
 
 **41 improvements and bug fixes**
 
-* 28 bug fixes and improvements from the Community Edition listed above, plus 13 more listed here.
+* 28 bug fixes and improvements from the free release listed above, plus 13 more listed here.
 * In TokenizedTextBox, setting the focus will now be supported in code-behind.
 * In Calendar, when using the Metro theme, the “X” for the Blackout dates will now be visible.
 * In MaterialTextField, updating the Text property with a binding will now animate the Watermark accordingly.
