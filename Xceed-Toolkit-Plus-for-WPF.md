@@ -167,7 +167,7 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../../wiki/MultiColumnComboBox">Multi-column ComboBox</a></td>
+<td>&nbsp;<a href="../wiki/MultiColumnComboBox">Multi-column ComboBox</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
