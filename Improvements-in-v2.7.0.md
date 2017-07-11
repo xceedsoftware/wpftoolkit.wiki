@@ -1,4 +1,6 @@
-## <a id="Community270"></a>v2.7.0 Community Edition (April 6, 2016)
+## <a id="Community270"></a>v2.7.0
+
+_Released April 6, 2016._
 
 **31 bug fixes and improvements**
 
@@ -44,7 +46,7 @@ _Shipped to registered users of the Plus Edition on June 8, 2015._
 
 **A total of 41 bug fixes and improvements**
 
-* 31 bug fixes and improvements from Community Edition 2.7.0
+* 31 bug fixes and improvements from free release listed above
 * In ToggleSwitch, the properties ThumbLeftContent and ThumbRightContent are now of type "object" instead of "string". So any content can be put in the ToggleSwitch. The property ThumbStyle has been added to redefine the Style of the Thumb. Please note that using ThumbStyle will disable the following properties : ThumbLeftContent, ThumbRightContent, ThumbForeground, ThumbBackground, ThumbBorderBrush, ThumbBorderThickness, ThumbHoverBackground, ThumbHoverBorderBrush, ThumbPressedBackground, ThumbPressedBorderBrush.
 * In PropertyGrid, using the DependsOn attribute on properties will now update the validation on the depending properties.
 * In ListBox, the SearchTextBox's Background, BorderThickness and BorderBrush can now be set when styling the ListBox's SearchTextBox.
