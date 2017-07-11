@@ -4,7 +4,7 @@
 <h2>Get more controls, features, and updates.</h2>
 <p>The free, open source Extended WPF Toolkit is updated multiple times a year and is widely used. For professional developers that need the latest and greatest, and want to have the most complete set of controls and features possible, <strong>Xceed Toolkit Plus for WPF</strong> is the upgrade to get.
 
-<a href="https://xceed.com/xceed-toolkit-plus-for-wpf">Xceed Toolkit Plus for WPF</a> is at least one release ahead, so you get the latest bug fixes and improvements months in advance. It also provides additional controls and features, and if you get the 1-year subscription, includes updates and priority technical support. For developers that want the ultimate datagrid control for WPF, a more feature rich version of the one provided in Extended WPF Toolkit is available when you get <a title="Xceed Business Suite for WPF home page" href="https://xceed.com/xceed-business-suite-for-wpf/">Xceed Business Suite for WPF</a>. 
+<a href="https://xceed.com/xceed-toolkit-plus-for-wpf">Xceed Toolkit Plus for WPF</a> is at least one release ahead, so you get the latest bug fixes and improvements months in advance. It also provides additional controls and features, and if you get the 1-year subscription, includes updates and priority technical support. For developers that want the ultimate datagrid control for WPF, a more feature rich version of the one provided in Extended WPF Toolkit is available when you get <a title="Xceed Business Suite for WPF" href="https://xceed.com/xceed-business-suite-for-wpf/">Xceed Business Suite for WPF</a>. 
 
 <p><a title="Xceed Toolkit Plus for WPF (Shop)" href="https://xceed.com/product/xceed-toolkit-plus-for-wpf"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=wpftoolkit&amp;DownloadId=903845" alt="Buy Now (Limited Time)" width="241" height="60" /></a>&nbsp;</p>
 <h2>Feature comparison</h2>
@@ -16,9 +16,9 @@
 <p><strong><br />Extended<br /> </strong><strong>WPF Toolkit</strong></p>
 </td>
 <td style="text-align: center;">
-<p><strong><br /> Plus<br /> </strong><strong>Edition</strong></p>
+<p><a href="https://xceed.com/xceed-toolkit-plus-for-wpf"><strong><br /> Plus<br /> </strong><strong>Edition</strong></a></p>
 </td>
-<td style="text-align: center;"><strong>Xceed<br /> Business </strong><br /> <strong>Suite</strong></td>
+<td style="text-align: center;"><a title="Xceed Business Suite for WPF" href="https://xceed.com/xceed-business-suite-for-wpf/"><strong>Xceed<br /> Business </strong><br /> <strong>Suite</strong></a></td>
 </tr>
 <tr>
 <td><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong></td>
