@@ -149,7 +149,7 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Charts">Charts</a></td>
+<td>&nbsp;<a href="../../wiki/Charts">Charts</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
