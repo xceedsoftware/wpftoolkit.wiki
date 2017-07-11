@@ -1,6 +1,6 @@
 <div class="wikidoc">
 
-# Controls
+## Controls
 
 *   [[AutoSelectTextBox]]
 *   [[AvalonDock]]
@@ -63,7 +63,7 @@
 *   [[Wizard]]
 *   [[Zoombox]]
 
-# Themes
+## Themes
 
 *   Windows 7
 *   Windows 8
@@ -77,11 +77,11 @@
 
 [[Themes Usage Instructions]]
 
-# Installation and Usage Instructions
+## Installation and Usage Instructions
 
 Please note: Extended WPF Toolkit is dependent on .NET Framework 4.0\. You must install .NET Framework 4.0 in order to use any features in the Toolkit.
 
-# Instructions for using the Extended WPF Toolkit binaries:
+## Instructions for using Extended WPF Toolkit binaries:
 
 1.  Install .NET Framework 4.0\.
 2.  Download the ExtendedWPFToolkit_Binaries
