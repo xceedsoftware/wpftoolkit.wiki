@@ -1,4 +1,4 @@
-## <a id="Community310"></a>v3.1.0 Community Edition
+## <a id="Community310"></a>v3.1.0
 
 _Released July 11, 2017._
 
@@ -48,7 +48,7 @@ _Released to registered users of the Plus Edition on July 12, 2016._
 
 **56 improvements and bug fixes**
 
-* 37 bug fixes and improvements from the Community Edition listed above, plus 19 more listed here.
+* 37 bug fixes and improvements from the free release listed above, plus 19 more listed here.
 * All controls in the Toolkit now have a Windows 10 theme.
 * In Chart, the new property Axis.LabelDecimalCount can now be used to specify the decimal count for axis labels.
 * In Chart, axes will no longer duplicate DateTime labels.
