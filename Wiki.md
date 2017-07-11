@@ -94,7 +94,7 @@ Please note: Extended WPF Toolkit is dependent on .NET Framework 4.0\. You must 
     3.  Add a new xmlns (xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit" for most of the controls, xmlns:xcdg="http://schemas.xceed.com/wpf/xaml/datagrid" for the datagrid control) to the top of XAML files
     4.  Remember to use the namespace prefix (in the above example, <xctk: ...> or <xcdg: ...>) in the body of your XAML
 
-# Installation using NuGet
+## Installation using NuGet
 
 1.  Install NuGet (can be downloaded for [this link](http://visualstudiogallery.msdn.microsoft.com/27077b70-9dad-4c64-adcf-c7cf6bc9970c)).
 2.  Open your Visual Studio.
