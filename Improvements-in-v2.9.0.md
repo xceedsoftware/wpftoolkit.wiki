@@ -1,4 +1,4 @@
-## <a id="Community290"></a>v2.9.0 Community Edition
+## <a id="Community290"></a>v2.9.0
 
 _Released June 14, 2016._
 
@@ -43,7 +43,7 @@ _Released to registered users of the Plus Edition on February 10, 2016._
 
 **43 improvements and bug fixes**
 
-* 32 bug fixes and improvements from the Community Edition listed above, plus 11 more listed here.
+* 32 bug fixes and improvements from the free release listed above, plus 11 more listed here.
 * Setting the LicenseKey of a Toolkit Metro Theme in xaml and using a Toolkit control in MainWindow.Resources will no longer result in an exception.
 * In Zoombox, when the property IsUsingScrollBars is true and one of its srollbars is moved, the event Scroll will now be raised.
 * In TokenizedTextBox, the scrollBar’s thumb of the suggestion popup will now have a standard height.
