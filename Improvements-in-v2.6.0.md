@@ -1,4 +1,6 @@
-## <a id="Community260"></a>v2.6 Community Edition (January 8, 2016)
+## <a id="Community260"></a>v2.6
+
+_Released January 8, 2016._
 
 **15 bug fixes and improvements**
 
