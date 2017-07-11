@@ -149,7 +149,7 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../../wiki/Charts">Charts</a></td>
+<td>&nbsp;<a href="../wiki/Charts">Charts</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -173,19 +173,19 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PileFlowPanel">PileFlowPanel</a></td>
+<td>&nbsp;<a href="../wiki/PileFlowPanel">PileFlowPanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RadialGauge">RadialGauge</a></td>
+<td>&nbsp;<a href="../wiki/RadialGauge">RadialGauge</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Rating">Rating</a></td>
+<td>&nbsp;<a href="../wiki/Rating">Rating</a></td>
 <td style="text-align: center;"><strong>&nbsp;</strong></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -197,145 +197,145 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=StyleableWindow">StyleableWindow</a></td>
+<td>&nbsp;<a href="../wiki/StyleableWindow">StyleableWindow</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=TokenizedTextBox">TokenizedTextBox</a></td>
+<td>&nbsp;<a href="../wiki/TokenizedTextBox">TokenizedTextBox</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ToggleSwitch">ToggleSwitch</a></td>
+<td>&nbsp;<a href="../wiki/ToggleSwitch">ToggleSwitch</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Ultimate%20ListBox">Ultimate ListBox</a></td>
+<td>&nbsp;<a href="../wiki/Ultimate-ListBox">Ultimate ListBox</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=AvalonDock">AvalonDock</a> (Docking windows)</td>
+<td>&nbsp;<a href="../wiki/AvalonDock">AvalonDock</a> (Docking windows)</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=AutoSelectTextBox">AutoSelectTextBox</a></td>
+<td>&nbsp;<a href="../wiki/AutoSelectTextBox">AutoSelectTextBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=BusyIndicator">BusyIndicator</a></td>
+<td>&nbsp;<a href="../wiki/BusyIndicator">BusyIndicator</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ButtonSpinner">ButtonSpinner</a></td>
+<td>&nbsp;<a href="../wiki/ButtonSpinner">ButtonSpinner</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ByteUpDown">ByteUpDown</a></td>
+<td>&nbsp;<a href="../wiki/ByteUpDown">ByteUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Calculator">Calculator</a></td>
+<td>&nbsp;<a href="../wiki/Calculator">Calculator</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=CalculatorUpDown">CalculatorUpDown</a></td>
+<td>&nbsp;<a href="../wiki/CalculatorUpDown">CalculatorUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=CheckComboBox">CheckComboBox</a></td>
+<td>&nbsp;<a href="../wiki/CheckComboBox">CheckComboBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=CheckListBox">CheckListBox</a></td>
+<td>&nbsp;<a href="../wiki/CheckListBox">CheckListBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ChildWindow">ChildWindow</a></td>
+<td>&nbsp;<a href="../wiki/ChildWindow">ChildWindow</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=CollectionControl">CollectionControl</a></td>
+<td>&nbsp;<a href="../wiki/CollectionControl">CollectionControl</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=CollectionControlDialog">CollectionControlDialog</a></td>
+<td>&nbsp;<a href="../wiki/CollectionControlDialog">CollectionControlDialog</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ColorCanvas">ColorCanvas</a></td>
+<td>&nbsp;<a href="../wiki/ColorCanvas">ColorCanvas</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ColorPicker">ColorPicker</a></td>
+<td>&nbsp;<a href="../wiki/ColorPicker">ColorPicker</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DataGrid">DataGrid</a></td>
+<td>&nbsp;<a href="../wiki/DataGrid">DataGrid</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DateTimePicker">DateTimePicker</a></td>
+<td>&nbsp;<a href="../wiki/DateTimePicker">DateTimePicker</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DateTimeUpDown">DateTimeUpDown</a></td>
+<td>&nbsp;<a href="../wiki/DateTimeUpDown">DateTimeUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DecimalUpDown">DecimalUpDown</a></td>
+<td>&nbsp;<a href="../wiki/DecimalUpDown">DecimalUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DoubleUpDown">DoubleUpDown</a></td>
+<td>&nbsp;<a href="../wiki/DoubleUpDown">DoubleUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DropDownButton">DropDownButton</a></td>
+<td>&nbsp;<a href="../wiki/DropDownButton">DropDownButton</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -347,121 +347,121 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=IntegerUpDown">IntegerUpDown</a></td>
+<td>&nbsp;<a href="../wiki/IntegerUpDown">IntegerUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=LongUpDown">LongUpDown</a></td>
+<td>&nbsp;<a href="../wiki/LongUpDown">LongUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Magnifier">Magnifier</a></td>
+<td>&nbsp;<a href="../wiki/Magnifier">Magnifier</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=MaskedTextBox">MaskedTextBox</a></td>
+<td>&nbsp;<a href="../wiki/MaskedTextBox">MaskedTextBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=MessageBox">MessageBox</a></td>
+<td>&nbsp;<a href="../wiki/MessageBox">MessageBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=MultiLineTextEditor">MultiLineTextEditor</a></td>
+<td>&nbsp;<a href="../wiki/MultiLineTextEditor">MultiLineTextEditor</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PieChart">PieChart</a></td>
+<td>&nbsp;<a href="../wiki/PieChart">PieChart</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PrimitiveTypeCollectionEditor">PrimitiveTypeCollectionEditor</a></td>
+<td>&nbsp;<a href="../wiki/PrimitiveTypeCollectionEditor">PrimitiveTypeCollectionEditor</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid">PropertyGrid</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid">PropertyGrid</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RangeSlider">RangeSlider</a></td>
+<td>&nbsp;<a href="../wiki/RangeSlider">RangeSlider</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RichTextBox">RichTextBox</a></td>
+<td>&nbsp;<a href="../wiki/RichTextBox">RichTextBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RichTextBoxFormatBar">RichTextBoxFormatBar</a></td>
+<td>&nbsp;<a href="../wiki/RichTextBoxFormatBar">RichTextBoxFormatBar</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ShortUpDown">ShortUpDown</a></td>
+<td>&nbsp;<a href="../wiki/ShortUpDown">ShortUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=SingleUpDown">SingleUpDown</a></td>
+<td>&nbsp;<a href="../wiki/SingleUpDown">SingleUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=SplitButton">SplitButton</a></td>
+<td>&nbsp;<a href="../wiki/SplitButton">SplitButton</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=SwitchPanel">SwitchPanel</a></td>
+<td>&nbsp;<a href="../wiki/SwitchPanel">SwitchPanel</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=TimelinePanel">TimelinePanel</a></td>
+<td>&nbsp;<a href="../wiki/TimelinePanel">TimelinePanel</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=TimePicker">TimePicker</a></td>
+<td>&nbsp;<a href="../wiki/TimePicker">TimePicker</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=TimeSpanUpDown">TimeSpanUpDown</a></td>
+<td>&nbsp;<a href="../wiki/TimeSpanUpDown">TimeSpanUpDown</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ValueRangeTextBox">ValueRangeTextBox</a></td>
+<td>&nbsp;<a href="../wiki/ValueRangeTextBox">ValueRangeTextBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -479,31 +479,31 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=WatermarkTextBox">WatermarkTextBox</a></td>
+<td>&nbsp;<a href="../wiki/WatermarkTextBox">WatermarkTextBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=WindowContainer">WindowContainer</a></td>
+<td>&nbsp;<a href="../wiki/WindowContainer">WindowContainer</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=WindowControl">WindowControl</a></td>
+<td>&nbsp;<a href="../wiki/WindowControl">WindowControl</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Wizard">Wizard</a></td>
+<td>&nbsp;<a href="../wiki/Wizard">Wizard</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Zoombox">Zoombox</a></td>
+<td>&nbsp;<a href="../wiki/Zoombox">Zoombox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -527,79 +527,79 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature1">Custom properties</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature1">Custom properties</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature2">Advanced setting of property editors</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature2">Advanced setting of property editors</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature3">Expandable properties when multi-selecting</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature3">Expandable properties when multi-selecting</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature4">Collapse categories with specific attributes</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature4">Collapse categories with specific attributes</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature5">Attributes for localization</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature5">Attributes for localization</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature6">Override property's editor definitions</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature6">Override property's editor definitions</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature7">Insert/remove properties at runtime</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature7">Insert/remove properties at runtime</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature8">List source for properties</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature8">List source for properties</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature9">Show common properties of multiple objects</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature9">Show common properties of multiple objects</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature10">Custom properties list</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature10">Custom properties list</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature12">Category ordering without attributes</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature12">Category ordering without attributes</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature13">Validation when using multi-selected objects</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature13">Validation when using multi-selected objects</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PropertyGrid%20Plus#feature14">DependsOn Attribute</a></td>
+<td>&nbsp;<a href="../wiki/PropertyGrid-Plus#feature14">DependsOn Attribute</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -623,7 +623,7 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=ChildWindow%20Plus">Resize and maximize features</a></td>
+<td>&nbsp;<a href="../wiki/ChildWindow-Plus">Resize and maximize features</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -647,79 +647,79 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=WrapPanel">WrapPanel</a></td>
+<td>&nbsp;<a href="../wiki/WrapPanel">WrapPanel</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RandomPanel">RandomPanel</a></td>
+<td>&nbsp;<a href="../wiki/RandomPanel">RandomPanel</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=AnimatedTimelinePanel">AnimatedTimelinePanel</a></td>
+<td>&nbsp;<a href="../wiki/AnimatedTimelinePanel">AnimatedTimelinePanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=AutoStretchStackPanel">AutoStretchStackPanel</a></td>
+<td>&nbsp;<a href="../wiki/AutoStretchStackPanel">AutoStretchStackPanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=CameraPanel">CameraPanel</a></td>
+<td>&nbsp;<a href="../wiki/CameraPanel">CameraPanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Canvas">Canvas</a></td>
+<td>&nbsp;<a href="../wiki/Canvas">Canvas</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Carousel">Carousel</a></td>
+<td>&nbsp;<a href="../wiki/Carousel">Carousel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=DockPanel">DockPanel</a></td>
+<td>&nbsp;<a href="../wiki/DockPanel">DockPanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Grid">Grid</a></td>
+<td>&nbsp;<a href="../wiki/Grid">Grid</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=PerspectivePanel">PerspectivePanel</a></td>
+<td>&nbsp;<a href="../wiki/PerspectivePanel">PerspectivePanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RadialCanvas">RadialCanvas</a></td>
+<td>&nbsp;<a href="../wiki/RadialCanvas">RadialCanvas</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=RelativeCanvas">RelativeCanvas</a></td>
+<td>&nbsp;<a href="../wiki/RelativeCanvas">RelativeCanvas</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=StackedStackPanel">StackedStackPanel</a></td>
+<td>&nbsp;<a href="../wiki/StackedStackPanel">StackedStackPanel</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -749,103 +749,103 @@
 <td style="text-align: center;">&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#masterdetailview">Master/detail view</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#masterdetailview">Master/detail view</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#treegridview">Tree grid view</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#treegridview">Tree grid view</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#cardview">Card view</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#cardview">Card view</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#3dview">3D view</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#3dview">3D view</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#filterrow">Filter row</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#filterrow">Filter row</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#insertionrow">Insertion row</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#insertionrow">Insertion row</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#autofilterpopup">Auto-filter popup</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#autofilterpopup">Auto-filter popup</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#statrows">Statistics rows and summary rows</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#statrows">Statistics rows and summary rows</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#printpreview">Print/preview</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#printpreview">Print/preview</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#exporting">Exporting</a> (CSV,&nbsp;Excel, etc.)&nbsp;</td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#exporting">Exporting</a> (CSV,&nbsp;Excel, etc.)&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#columnchooser">Column chooser</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#columnchooser">Column chooser</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#columnsplittercontrol">Column splitter control</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#columnsplittercontrol">Column splitter control</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#persistusersettings">Persist user settings</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#persistusersettings">Persist user settings</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#mergedcolumnheaders">Merged column headers</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#mergedcolumnheaders">Merged column headers</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#designtimesupport">Design-time support</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#designtimesupport">Design-time support</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#exceldragtoselect">Excel-like drag-to-select rows and cells</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#exceldragtoselect">Excel-like drag-to-select rows and cells</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="https://wpftoolkit.codeplex.com/wikipage?title=Advanced%20DataGrid#asyncbindingmode">Asynchronous binding mode</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#asyncbindingmode">Asynchronous binding mode</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
