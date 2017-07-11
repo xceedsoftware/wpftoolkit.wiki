@@ -24,7 +24,7 @@
 <td><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong></td>
 <td style="text-align: center;"><strong>&nbsp; &nbsp; &nbsp; &nbsp;</strong> Free<strong> &nbsp; &nbsp; &nbsp; &nbsp;</strong></td>
 <td style="text-align: center;">
-<p>$499.95 or&nbsp;<br /> $999.95<br /> w/subscription</p>
+<p>$499.95 or&nbsp;<br /> $999.95 with<br />subscription</p>
 </td>
 <td style="text-align: center;"><strong>&nbsp; &nbsp;</strong>$1999.95<strong> &nbsp;&nbsp;</strong></td>
 </tr>
@@ -121,7 +121,7 @@
 <tr>
 <td>&nbsp;Technical support</td>
 <td style="text-align: center;">&nbsp;</td>
-<td style="text-align: center;">With subscription</td>
+<td style="text-align: center;">subscription</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
@@ -342,7 +342,7 @@
 </tr>
 <tr>
 <td>&nbsp;IconButton</td>
-<td style="text-align: center;">Coming v3.2</td>
+<td style="text-align: center;"In v3.2</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
