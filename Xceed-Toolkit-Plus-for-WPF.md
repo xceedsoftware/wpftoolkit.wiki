@@ -59,7 +59,7 @@
 <td style="text-align: center;">14&nbsp;</td>
 </tr>
 <tr>
-<td>&nbsp;Windows 8 theme to match base WPF controls</td>
+<td>&nbsp;Windows 8 theme like base WPF controls</td>
 <td style="text-align: center;">YES&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -83,25 +83,25 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Above themes also style&nbsp;all&nbsp;base WPF controls</td>
+<td>&nbsp;Themes also style&nbsp;all&nbsp;base WPF controls</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Your issues and suggestions get priority</td>
+<td>&nbsp;Your issues & suggestions get priority</td>
 <td style="text-align: center;"><strong>&nbsp;</strong></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Plus Edition&nbsp;of PropertyGrid and other controls</td>
+<td>&nbsp;Plus Edition&nbsp; PropertyGrid & other controls</td>
 <td style="text-align: center;"><strong>&nbsp;</strong></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Controls for creating Material Design look</td>
+<td>&nbsp;Controls for Material Design look</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">16</td>
 <td style="text-align: center;">16</td>
@@ -125,7 +125,7 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Documentation integrated into Visual Studio</td>
+<td>&nbsp;Documentation within Visual Studio</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
