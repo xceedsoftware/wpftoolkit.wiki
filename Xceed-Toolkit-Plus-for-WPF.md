@@ -8,12 +8,12 @@
 
 <p><a title="Xceed Toolkit Plus for WPF (Shop)" href="https://xceed.com/product/xceed-toolkit-plus-for-wpf"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=wpftoolkit&amp;DownloadId=903845" alt="Buy Now (Limited Time)" width="241" height="60" /></a>&nbsp;</p>
 <h2>Feature comparison</h2>
-<table style="height: 279px;" width="609">
+<table>
 <tbody>
 <tr>
 <td><strong>&nbsp;</strong></td>
 <td style="text-align: center;">
-<p><strong><br /> Community<br /> </strong><strong>Edition</strong></p>
+<p><strong><br />Extended<br /> </strong><strong>WPF Toolkit</strong></p>
 </td>
 <td style="text-align: center;">
 <p><strong><br /> Plus<br /> </strong><strong>Edition</strong></p>
@@ -48,9 +48,9 @@
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
-<td style="text-align: center;">v3.0.0</td>
-<td style="text-align: center;">v3.2.0</td>
-<td style="text-align: center;">v3.2.0</td>
+<td style="text-align: center;">v3.1.0</td>
+<td style="text-align: center;">v3.4.0</td>
+<td style="text-align: center;">v3.4.0</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
