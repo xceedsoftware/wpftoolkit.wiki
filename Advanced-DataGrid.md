@@ -22,6 +22,7 @@ The advanced version of the DataGrid includes the following additional features:
 * [Excel-like Drag-to-Select Rows and Cells](#excel-like-drag-to-select-rows-and-cells)
 * [Asynchronous Binding Mode](#asynchronous-binding-mode)
 * [Flexible Row](#flexible-row)
+* [Spanned Cells](#spanned-cells)
 
 ### Master / Detail View
 
@@ -136,3 +137,7 @@ While waiting for the value to arrive, the binding reports the value set on the 
 The FlexibleRow class represents a row that can be put inside any header or footer, and can display content that is not bound or related to the grid's data source.
 
 [[Advanced DataGrid_flexiblerow.png]]
+
+### Spanned Cells
+
+The datagrid has automatic and manual cell merging capabilities. Cells with identical text can automatically be displayed as one larger horizontal or vertical cell (or both). This allows the user to spot similar information more easily. Cells can also be merged programmatically to display their content in a combined way.
