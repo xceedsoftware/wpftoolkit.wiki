@@ -44,8 +44,7 @@ _Released to registered users of the Plus Edition on November 21, 2016._
 
 **44 improvements and bug fixes**
 
-24 improvements and bug fixes from the free edition (see above) plus 20 additional improvements and bug fixes:
-
+* 24 improvements and bug fixes from the free edition (see above)
 * In MaterialSwitch, when unchecked, the "CheckBackground" will no longer be visible behind the thumb.
 * In Chart, when "loaded" and "displayed", adding dataPoints will now correctly align the dataPoints and the grid lines.
 * In AvalonDock, the MetroAccent theme can now be set from XAML.
