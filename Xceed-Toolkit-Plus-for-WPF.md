@@ -42,7 +42,7 @@
 </tr>
 <tr>
 <td>&nbsp;WPF controls</td>
-<td style="text-align: center;">47</td>
+<td style="text-align: center;">48</td>
 <td style="text-align: center;"><strong>60&nbsp;</strong></td>
 <td style="text-align: center;">98<strong>&nbsp;</strong></td>
 </tr>
@@ -342,7 +342,7 @@
 </tr>
 <tr>
 <td>&nbsp;IconButton</td>
-<td style="text-align: center;"In v3.2</td>
+<td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
