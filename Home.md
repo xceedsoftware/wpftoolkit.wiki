@@ -10,7 +10,7 @@
 *   [[CheckComboBox]]
 *   [[CheckListBox]]
 *   [[ChildWindow]]
-*   [[ChildWindow Plus]] - **Plus Edition**
+*   [[ChildWindow Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[CollectionControl]]
 *   [[CollectionControlDialog]]
 *   [[ColorCanvas]]
@@ -20,41 +20,41 @@
 *   [[DateTimeUpDown]]
 *   [[DropDownButton]]
 *   [[IconButton]]
-*   [[FilePicker Plus]] - **Plus Edition**
+*   [[FilePicker Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[Magnifier]]
 *   [[MaskedTextBox]]
-*   [[Material Design controls]] - **Plus Edition**
+*   [[Material Design controls]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[MessageBox]]
-*   [[MessageBox Plus]] - **Plus Edition**
-*   [[MultiCalendar]] - **Plus Edition**
-*   [[MultiColumnComboBox]] - **Plus Edition**
+*   [[MessageBox Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[MultiCalendar]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[MultiColumnComboBox]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[MultiLineTextEditor]]
 *   [[NumericUpDown-derived controls]] (for decimal, double, byte, integer, long, short, and single types)
 *   [Panel controls](../Panels) (SwitchPanel control provides an animated, switchable environment for children and panels)
 *   [[PieChart]]
-*   [[PileFlowPanel]] - **Plus Edition**
+*   [[PileFlowPanel]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[PrimitiveTypeCollectionEditor]]
 *   [[PropertyGrid]]
-*   [[PropertyGrid Plus]] - **Plus Edition**
-*   [[RadialGauge]] - **Plus Edition**
+*   [[PropertyGrid Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[RadialGauge]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[RangeSlider]]
-*   [[Rating]] - **Plus Edition**
+*   [[Rating]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[RichTextBox]]
 *   [[RichTextBoxFormatBar]]
-*   [[SlideShow]] - **Plus Edition**
+*   [[SlideShow]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[SplitButton]]
-*   [[StyleableWindow]] - **Plus Edition**
+*   [[StyleableWindow]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[SwitchPanel]]
-*   [[SwitchPanel Plus]] - **Plus Edition**
+*   [[SwitchPanel Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[TimelinePanel]]
 *   [[TimePicker]]
 *   [[TimeSpanUpDown]]
-*   [[TokenizedTextBox]] - **Plus Edition**
-*   [[ToggleSwitch]] - **Plus Edition**
-*   [[Ultimate ListBox]] - **Plus Edition**
+*   [[TokenizedTextBox]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[ToggleSwitch]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[Ultimate ListBox]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[ValueRangeTextBox]]
 *   [[WatermarkComboBox]]
-*   [[WatermarkPasswordBox]] - **Plus Edition**
+*   [[WatermarkPasswordBox]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[WatermarkTextBox]]
 *   [[WindowContainer]]
 *   [[WindowControl]]
@@ -66,14 +66,14 @@
 
 *   Windows 7
 *   Windows 8
-*   Windows 10 - **Plus Edition**
-*   Metro Light - **Plus Edition**
-*   Metro Dark - **Plus Edition**
-*   Office2007 Blue - **Plus Edition**
-*   Office2007 Black - **Plus Edition**
-*   Office2007 Silver - **Plus Edition**
+*   Windows 10 - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   Metro Light - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   Metro Dark - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   Office2007 Blue - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   Office2007 Black - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   Office2007 Silver - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   and more...
-*   Office2007 Silver - **Plus Edition**
+*   Office2007 Silver - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   and more...
 
 [[Themes Usage Instructions]]
