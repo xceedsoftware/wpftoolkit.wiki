@@ -341,7 +341,7 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;IconButton</td>
+<td>&nbsp;<a href="../wiki/IconButton">IconButton</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
