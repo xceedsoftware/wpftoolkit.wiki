@@ -6,7 +6,7 @@
 *   [[ButtonSpinner]]
 *   [[Calculator]]
 *   [[CalculatorUpDown]]
-*   [[Charts]] - [**Plus Edition**](/Xceed-Toolkit-Plus-for-WPF)
+*   [[Charts]] - [**Plus Edition**](../../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[CheckComboBox]]
 *   [[CheckListBox]]
 *   [[ChildWindow]]
