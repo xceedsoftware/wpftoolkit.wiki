@@ -24,7 +24,7 @@
 <td><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong></td>
 <td style="text-align: center;"><strong>&nbsp; &nbsp; &nbsp; &nbsp;</strong> Free<strong> &nbsp; &nbsp; &nbsp; &nbsp;</strong></td>
 <td style="text-align: center;">
-<p>$499.95 or&nbsp;<br /> $999.95 with<br />subscription</p>
+<p>$399.95 or&nbsp;<br /> $999.95 with<br />subscription</p>
 </td>
 <td style="text-align: center;"><strong>&nbsp; &nbsp;</strong>$1999.95<strong> &nbsp;&nbsp;</strong></td>
 </tr>
