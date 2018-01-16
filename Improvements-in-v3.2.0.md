@@ -223,7 +223,6 @@ _Released to registered users of the Plus Edition on January 15, 2018._
 
 **40 improvements and bug fixes**
 
--- PLUS ONLY --
 * In ListBox, removing a ListBoxItem will no longer cause an exception relative to an unkonwn size. (Plus Only)
 * In MaterialButton, the disabled state will now be visible when a background has been set. (Plus Only)
 * In MaterialTabControl, modifying the TabStripPlacement after the control is loaded will no longer cause a crash. (Plus Only)
