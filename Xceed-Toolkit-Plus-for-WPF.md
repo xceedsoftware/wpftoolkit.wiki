@@ -49,8 +49,8 @@
 <tr>
 <td>&nbsp;Toolkit version</td>
 <td style="text-align: center;">v3.2.0</td>
-<td style="text-align: center;">v3.5.0</td>
-<td style="text-align: center;">v3.5.0</td>
+<td style="text-align: center;">v3.6.0</td>
+<td style="text-align: center;">v3.6.0</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
@@ -150,6 +150,12 @@
 </tr>
 <tr>
 <td>&nbsp;<a href="../wiki/Charts">Charts</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;ExtendedTabControl</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
