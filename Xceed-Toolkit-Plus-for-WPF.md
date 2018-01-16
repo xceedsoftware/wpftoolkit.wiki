@@ -43,8 +43,8 @@
 <tr>
 <td>&nbsp;WPF controls</td>
 <td style="text-align: center;">48</td>
-<td style="text-align: center;"><strong>60&nbsp;</strong></td>
-<td style="text-align: center;">98<strong>&nbsp;</strong></td>
+<td style="text-align: center;"><strong>61&nbsp;</strong></td>
+<td style="text-align: center;">99<strong>&nbsp;</strong></td>
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
