@@ -26,7 +26,9 @@
 <td style="text-align: center;">
 <p>From $399.95</p>
 </td>
-<td style="text-align: center;"><strong>&nbsp; &nbsp;</strong>From $1199.95<strong> &nbsp;&nbsp;</strong></td>
+<td style="text-align: center;">
+<p>From $1199.95<p>
+</td>
 </tr>
 <tr>
 <td>&nbsp;</td>
