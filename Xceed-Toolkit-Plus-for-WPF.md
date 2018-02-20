@@ -6,7 +6,7 @@
 
 <a href="https://xceed.com/xceed-toolkit-plus-for-wpf">Xceed Toolkit Plus for WPF</a> is at least one release ahead, so you get the latest bug fixes and improvements months in advance. It also provides additional controls and features, and a 1-year subscription which includes updates and technical support. For developers that want the ultimate datagrid control for WPF, a more feature rich version of the one provided in Extended WPF Toolkit and Toolkit Plus is available when you get <a title="Xceed Business Suite for WPF" href="https://xceed.com/xceed-business-suite-for-wpf/">Xceed Business Suite for WPF</a>. 
 
-<p><a title="Xceed Toolkit Plus for WPF (Shop)" href="https://xceed.com/product/xceed-toolkit-plus-for-wpf"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=wpftoolkit&amp;DownloadId=903845" alt="Buy Now (Limited Time)" width="241" height="60" /></a>&nbsp;</p>
+<p><a title="Xceed Toolkit Plus for WPF (Shop)" href="https://xceed.com/product/xceed-toolkit-plus-for-wpf"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=wpftoolkit&amp;DownloadId=903845" alt="Buy Now" width="241" height="60" /></a>&nbsp;</p>
 <h2>Feature comparison</h2>
 <table>
 <tbody>
