@@ -38,6 +38,11 @@ You can control the appearance of the Magnifier by setting some of the available
 | Target | Gets or sets the UIElement to which the Magnifier is attached. |
 | ZoomFactor | Gets or sets the amount to zoom into an element.  The value ranges from 0.0 to 1.0.  The smaller the number, the further zoomed in you are.  1.0 is normal text or 100% of original size, 0.0 is the most you can zoom in. |
 
+### Methods
+| Method | Description |
+| --- | --- |
+| Freeze | Use this method with a true parameter to tell the Magnifier to stop updating its position (to not follow the mouse position). Use this method with a false parameter to tell the Magnifier to start updating its position(to follow the mouse position). |
+
 ### Example
 [[Magnifier_magnifier_withborder.png]]
 
