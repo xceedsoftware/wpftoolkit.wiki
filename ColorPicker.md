@@ -25,6 +25,7 @@ The ColorPicker is an editor that allows a user to pick a color from predefined 
 | ButtonStyle | Gets or sets the dropdown button style. |
 | ColorMode | Gets or sets the current display of the ColorPicker (ColorPalette or ColorCanvas). By default, ColorPalette. |
 | DisplayColorAndName | Gets or sets a value indicating if the control should display the color, or the color and color name. |
+| DisplayColorTooltip | Gets or sets if Tooltips will be shown in the popup of the ColorPicker to display the preset color names. Default is True. |
 | IsOpen | Gets or sets the value indicating if the color dropdown is open. |
 | RecentColors | Gets or sets all the recently selected colors. |
 | RecentColorsHeader | Gets or sets the header text of the Recent Colors section. |
