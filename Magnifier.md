@@ -5,6 +5,7 @@ The Magnifier control does exactly what is sounds like.  It allows a user to mag
 
 * [Usage](#usage)
 * [Properties](#properties)
+* [Methods](#methods)
 * [Example](#example)
 
 ### Usage
