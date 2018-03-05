@@ -48,6 +48,8 @@ _Released March 5, 2018._
 
 _Released to registered users of the Plus Edition on March 1, 2017._
 
+**Major Update**
+
 * Major update to DataGrid control providing significantly improved performance, reliability and functionality.
 
 **44 improvements and bug fixes**
