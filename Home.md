@@ -30,7 +30,7 @@
 *   [[MultiColumnComboBox]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[MultiLineTextEditor]]
 *   [[NumericUpDown-derived controls]] (for decimal, double, byte, integer, long, short, and single types)
-*   [Panel controls](../Panels) (SwitchPanel control provides an animated, switchable environment for children and panels)
+*   [Panel controls](../wiki/Panels) (SwitchPanel control provides an animated, switchable environment for children and panels)
 *   [[PieChart]]
 *   [[PileFlowPanel]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[PrimitiveTypeCollectionEditor]]
