@@ -19,8 +19,9 @@
 *   [[DateTimePicker]]
 *   [[DateTimeUpDown]]
 *   [[DropDownButton]]
-*   [[IconButton]]
+*   [[ExtendedTabControl]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[FilePicker Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[IconButton]]
 *   [[Magnifier]]
 *   [[MaskedTextBox]]
 *   [[Material Design controls]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
