@@ -140,4 +140,6 @@ The FlexibleRow class represents a row that can be put inside any header or foot
 
 ### Spanned Cells
 
-The datagrid has automatic and manual cell merging capabilities. Cells with identical text can automatically be displayed as one larger horizontal or vertical cell (or both). This allows the user to spot similar information more easily. Cells can also be merged programmatically to display their content in a combined way.
+The datagrid has automatic and manual cell merging capabilities. Cells with identical text can automatically be displayed as one larger horizontal or vertical cell (or both). This allows the user to spot similar information more easily. Cells can also be merged programmatically to display their content in a combined way (as shown by the City and Country columns in the image below).
+
+[[Advanced DataGrid_spannedcells.png]]
