@@ -45,14 +45,14 @@
 <tr>
 <td>&nbsp;WPF controls</td>
 <td style="text-align: center;">48</td>
-<td style="text-align: center;"><strong>61&nbsp;</strong></td>
-<td style="text-align: center;">99<strong>&nbsp;</strong></td>
+<td style="text-align: center;">101<strong>61&nbsp;</strong></td>
+<td style="text-align: center;">106<strong>&nbsp;</strong></td>
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
 <td style="text-align: center;">v3.4.0</td>
 <td style="text-align: center;">v3.7.0</td>
-<td style="text-align: center;">v3.7.0</td>
+<td style="text-align: center;">2018 v2</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
