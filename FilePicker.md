@@ -1,4 +1,4 @@
-# FilePicker Plus
+# FilePicker
 _Only available in the Plus Edition_
 
 Derives from System.Windows.Controls.Control
