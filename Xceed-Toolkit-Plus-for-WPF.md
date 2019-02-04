@@ -1027,6 +1027,18 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#searchcontrol">Search Control</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#advancedfiltering">Advanced Filtering</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
 <td>&nbsp;<a href="../wiki/Advanced-DataGrid#statseditorcontrol">Stats Editor Control</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
