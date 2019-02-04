@@ -23,6 +23,7 @@ The advanced version of the DataGrid includes the following additional features:
 * [Asynchronous Binding Mode](#asynchronous-binding-mode)
 * [Flexible Row](#flexible-row)
 * [Spanned Cells](#spanned-cells)
+* [Stats Editor Control](#stats-editor-control)
 
 ### Master / Detail View
 
@@ -143,3 +144,7 @@ The FlexibleRow class represents a row that can be put inside any header or foot
 The datagrid has automatic and manual cell merging capabilities. Cells with identical text can automatically be displayed as one larger horizontal or vertical cell (or both). This allows the user to spot similar information more easily. Cells can also be merged programmatically to display their content in a combined way (as shown by the City and Country columns in the image below).
 
 [[Advanced DataGrid_spannedcells.png]]
+
+### Stats Editor Control
+
+The StatsEditorControl gives the user the ability to view, add, edit and remove the statistics displayed in a StatRow.
