@@ -1015,19 +1015,19 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../wiki/Advanced-DataGrid#flexible-row">Flexible Row</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#flexiblerow">Flexible Row</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../wiki/Advanced-DataGrid#spanned-cells">Spanned Cells</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#spannedcells">Spanned Cells</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../wiki/Advanced-DataGrid#stats-editor-control">Stats Editor Control</a></td>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#statseditorcontrol">Stats Editor Control</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
