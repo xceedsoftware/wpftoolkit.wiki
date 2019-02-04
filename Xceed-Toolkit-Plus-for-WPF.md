@@ -24,7 +24,7 @@
 <td><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong></td>
 <td style="text-align: center;"><strong>&nbsp; &nbsp; &nbsp; &nbsp;</strong> Free<strong> &nbsp; &nbsp; &nbsp; &nbsp;</strong></td>
 <td style="text-align: center;">
-<p>From $399.95</p>
+<p>From $409.95</p>
 </td>
 <td style="text-align: center;">
 <p>From $1199.95<p>
@@ -44,15 +44,15 @@
 </tr>
 <tr>
 <td>&nbsp;WPF controls</td>
-<td style="text-align: center;">48</td>
-<td style="text-align: center;"><strong>63&nbsp;</strong></td>
-<td style="text-align: center;">90<strong>&nbsp;</strong></td>
+<td style="text-align: center;">49</td>
+<td style="text-align: center;"><strong>95&nbsp;</strong></td>
+<td style="text-align: center;">108<strong>&nbsp;</strong></td>
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
 <td style="text-align: center;">v3.4.0</td>
-<td style="text-align: center;">v3.7.0</td>
-<td style="text-align: center;">2018 v2</td>
+<td style="text-align: center;">v3.8.0</td>
+<td style="text-align: center;">2019 v1</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
@@ -73,13 +73,13 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Metro theme</td>
+<td>&nbsp;2 Metro themes</td>
 <td style="text-align: center;"><strong>&nbsp;</strong></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Office theme</td>
+<td>&nbsp;3 Office themes</td>
 <td style="text-align: center;"><strong>&nbsp;</strong></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -105,8 +105,8 @@
 <tr>
 <td>&nbsp;Controls for Material Design look</td>
 <td style="text-align: center;">&nbsp;</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">16</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">21</td>
 </tr>
 <tr>
 <td>&nbsp;Advanced features in&nbsp;DataGrid control</td>
@@ -379,6 +379,12 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
+<td>&nbsp;<a href="../wiki/Material-Design-controls">21 Material Design controls</a></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
 <td>&nbsp;<a href="../wiki/MessageBox">MessageBox</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -445,8 +451,14 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../wiki/SwitchPanel">SwitchPanel</a></td>
+<td>&nbsp;<a href="../wiki/SwitchPanel">2 SwitchPanel</a></td>
 <td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/SwitchPanel-Plus">12 new SwitchPanel</a></td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
@@ -632,6 +644,150 @@
 </tr>
 <tr>
 <td>&nbsp;<a href="../wiki/ChildWindow-Plus">Resize and maximize features</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;<strong>Material Design controls</strong></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialButton">MaterialButton</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialCheckBox">MaterialCheckBox</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialComboBox">MaterialComboBox</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialComboBoxItem">MaterialComboBoxItem</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialDropDown">MaterialDropDown</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialFrame">MaterialFrame</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialHamburger">MaterialHamburger</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialHamburgerMenu">MaterialHamburgerMenu</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialHamburgerMenuItem">MaterialHamburgerMenuItem</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialListBox">MaterialListBox</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialListBoxItem">MaterialListBoxItem</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialProgressBar">MaterialProgressBar</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialProgressBarCircular">MaterialProgressBarCircular</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialRadioButton">MaterialRadioButton</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialSlider">MaterialSlider</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialSwitch">MaterialSwitch</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialTabControl">MaterialTabControl</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialTabControlItem">MaterialTabControlItem</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialTextField">MaterialTextField</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialToast">MaterialToast</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/MaterialToolTip">MaterialTooltip</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
@@ -854,6 +1010,24 @@
 </tr>
 <tr>
 <td>&nbsp;<a href="../wiki/Advanced-DataGrid#asyncbindingmode">Asynchronous binding mode</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#flexible-row">Flexible Row</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#spanned-cells">Spanned Cells</a></td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
+<td>&nbsp;<a href="../wiki/Advanced-DataGrid#stats-editor-control">Stats Editor Control</a></td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
