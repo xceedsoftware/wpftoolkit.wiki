@@ -14,6 +14,8 @@ Each control exposes a **MaterialAccent** property, which represents the materia
 * [[MaterialComboBox]] and [[MaterialComboBoxItem]]
 * [[MaterialDropDown]]
 * [[MaterialFrame]]
+* [[MaterialHamburger]]
+* [[MaterialHamburgerMenu]] and [[MaterialHamburgerMenuItem]]
 * [[MaterialListBox]] and [[MaterialListBoxItem]]
 * [[MaterialProgressBar]]
 * [[MaterialProgressBarCircular]]
