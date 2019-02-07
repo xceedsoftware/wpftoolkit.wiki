@@ -4,7 +4,7 @@ _Released February 7, 2019._
 
 **26 bug fixes and improvements**
 
-* The DataGrid is now part of the Toolkit Plus for WPF.
+* The DataGrid control is now part of the Toolkit Plus for WPF.
 * In AvalonDock, dropping a LayoutDocument or LayoutAnchorable from a DockingManager to a nested DockingManager will no longer be allowed.
 * In AvalonDock, changing the theme while a Layout floating window is active will no longer cause a crash.
 * In AvalonDock, setting a Background on an implicit style for a LayoutAnchorSideControl will now work.
