@@ -15,12 +15,12 @@
 *   [[CollectionControlDialog]]
 *   [[ColorCanvas]]
 *   [[ColorPicker]]
-*   [[DataGrid]]
+*   [[DataGrid]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[DateTimePicker]]
 *   [[DateTimeUpDown]]
 *   [[DropDownButton]]
 *   [[ExtendedTabControl]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
-*   [[FilePicker Plus]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
+*   [[FilePicker]] - [**Plus Edition**](../wiki/Xceed-Toolkit-Plus-for-WPF)
 *   [[IconButton]]
 *   [[Magnifier]]
 *   [[MaskedTextBox]]
