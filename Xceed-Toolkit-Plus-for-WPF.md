@@ -44,13 +44,13 @@
 </tr>
 <tr>
 <td>&nbsp;WPF controls</td>
-<td style="text-align: center;">49</td>
+<td style="text-align: center;">48</td>
 <td style="text-align: center;"><strong>95&nbsp;</strong></td>
 <td style="text-align: center;">108<strong>&nbsp;</strong></td>
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
-<td style="text-align: center;">v3.4.0</td>
+<td style="text-align: center;">v3.5.0</td>
 <td style="text-align: center;">v3.8.0</td>
 <td style="text-align: center;">2019 v1</td>
 </tr>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td>&nbsp;<a href="../wiki/DataGrid">DataGrid</a></td>
-<td style="text-align: center;">YES</td>
+<td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
