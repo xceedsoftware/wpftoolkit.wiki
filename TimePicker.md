@@ -10,7 +10,7 @@ Represents a control that allows users to select a time.
 | --- | --- |
 | AllowSpin | Gets or sets a value indicating whether interacting with the spinner will result in increment/decrement operations. |
 | ClipValueToMinMax | Gets or sets if the value should be clipped when minimum/maximum is reached. |
-| DefaultValue | Gets or sets the value to use when the **Text** is null or empty. |
+| DefaultValue | Gets or sets the value to use when the **Text** is null or empty. (Inherited from InputBase) |
 | EndTime | Gets or sets the last time listed in the control's dropdown. |
 | Format | Gets or sets the time format displayed. |
 | FormatString | Gets or sets the format string used when **Format** is set to Custom. |
@@ -21,6 +21,7 @@ Represents a control that allows users to select a time.
 | Minimum | Gets or sets the Minimum allowed value. |
 | ShowButtonSpinner | Gets or sets a value indicating whether the button spinner is shown. |
 | StartTime | Gets or sets the first time listed in the control's dropdown. |
+| Text | Gets or sets the formatted string representation of the value. (Inherited from InputBase) |
 | TextAlignment | Gets or sets the alignment of the time picker's text. |
 | TimeInterval | Gets or sets the time interval between the TimeItem items listed in the dropdown. |
 | UpdateValueOnEnterKey | Gets or sets a value indicating whether the synchronization between "Value" and "Text" should be done only on the Enter key press (and lost focus). |
