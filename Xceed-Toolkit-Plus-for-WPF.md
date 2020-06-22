@@ -133,6 +133,12 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
+<td>&nbsp;UI Automation</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
 <td>&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
