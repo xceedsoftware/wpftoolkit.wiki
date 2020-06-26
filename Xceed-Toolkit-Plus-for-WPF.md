@@ -50,9 +50,9 @@
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
-<td style="text-align: center;">v3.5.0</td>
-<td style="text-align: center;">v3.8.0</td>
-<td style="text-align: center;">2019 v1</td>
+<td style="text-align: center;">v4.0.0</td>
+<td style="text-align: center;">v4.0.0</td>
+<td style="text-align: center;">2020 v1</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
