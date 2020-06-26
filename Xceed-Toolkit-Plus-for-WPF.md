@@ -139,6 +139,12 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
+<td>&nbsp;Support .NET Core 3 an up</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
 <td>&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
