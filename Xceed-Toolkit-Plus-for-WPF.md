@@ -50,8 +50,8 @@
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
-<td style="text-align: center;">v4.0.0</td>
-<td style="text-align: center;">v4.0.0</td>
+<td style="text-align: center;">v4.0.2</td>
+<td style="text-align: center;">v4.0.1</td>
 <td style="text-align: center;">2020 v1</td>
 </tr>
 <tr>
