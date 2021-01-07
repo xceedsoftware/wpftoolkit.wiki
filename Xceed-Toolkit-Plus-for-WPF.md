@@ -24,7 +24,7 @@
 <td><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong></td>
 <td style="text-align: center;"><strong>&nbsp; &nbsp; &nbsp; &nbsp;</strong> Free<strong> &nbsp; &nbsp; &nbsp; &nbsp;</strong></td>
 <td style="text-align: center;">
-<p>From $409.95</p>
+<p>From $419.95</p>
 </td>
 <td style="text-align: center;">
 <p>From $1199.95<p>
