@@ -85,6 +85,12 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
+<td>&nbsp;High Contrast mode</td>
+<td style="text-align: center;"><strong>&nbsp;</strong></td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
 <td>&nbsp;Themes also style&nbsp;all&nbsp;base WPF controls</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
