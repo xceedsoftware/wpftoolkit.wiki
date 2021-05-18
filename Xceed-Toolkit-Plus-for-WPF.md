@@ -27,7 +27,7 @@
 <p>From $429.95</p>
 </td>
 <td style="text-align: center;">
-<p>From $1229.95<p>
+<p>From $1289.95<p>
 </td>
 </tr>
 <tr>
