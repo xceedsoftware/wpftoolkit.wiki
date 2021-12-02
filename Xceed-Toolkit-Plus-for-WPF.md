@@ -151,6 +151,12 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
+<td>&nbsp;Support .NET 5</td>
+<td style="text-align: center;">&nbsp;</td>
+<td style="text-align: center;">YES</td>
+<td style="text-align: center;">YES</td>
+</tr>
+<tr>
 <td>&nbsp;Caching in Tab Panels</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;">YES</td>
