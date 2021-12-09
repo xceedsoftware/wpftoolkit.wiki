@@ -13,7 +13,7 @@
 <tr>
 <td><strong>&nbsp;</strong></td>
 <td style="text-align: center;">
-<p><strong><br />Extended<br /> </strong><strong>WPF Toolkit</strong></p>
+<p><strong><br />Extended<br /> </strong><strong>WPF Toolkit (for non-commercial use)</strong></p>
 </td>
 <td style="text-align: center;">
 <p><a href="https://xceed.com/xceed-toolkit-plus-for-wpf"><strong><br /> Plus<br /> </strong><strong>Edition</strong></a></p>
