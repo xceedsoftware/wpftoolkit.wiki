@@ -427,12 +427,6 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;<a href="../wiki/PieChart">PieChart</a></td>
-<td style="text-align: center;">YES</td>
-<td style="text-align: center;">YES</td>
-<td style="text-align: center;">YES</td>
-</tr>
-<tr>
 <td>&nbsp;<a href="../wiki/PrimitiveTypeCollectionEditor">PrimitiveTypeCollectionEditor</a></td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
