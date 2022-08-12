@@ -50,8 +50,8 @@
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
-<td style="text-align: center;">v4.3.0</td>
-<td style="text-align: center;">v4.3.1</td>
+<td style="text-align: center;">v4.4</td>
+<td style="text-align: center;">v4.4</td>
 <td style="text-align: center;">2022 v1</td>
 </tr>
 <tr>
@@ -151,8 +151,8 @@
 <td style="text-align: center;">YES</td>
 </tr>
 <tr>
-<td>&nbsp;Support .NET 5</td>
-<td style="text-align: center;">&nbsp;</td>
+<td>&nbsp;Support .NET 5/6</td>
+<td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 <td style="text-align: center;">YES</td>
 </tr>
