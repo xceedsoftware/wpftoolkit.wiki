@@ -81,11 +81,11 @@
 
 # Installation and Usage Instructions
 
-Please note: The Extended WPF Toolkit is dependent on .NET Framework 4.0. You must install .NET Framework 4.0 in order to use any features in the Toolkit.
+Please note: The Extended WPF Toolkit is dependent on .NET Framework 4.0( or .NET 5/6). You must install .NET Framework 4.0(or .NET 5/6) in order to use any features in the Toolkit.
 
 # Instructions for using the Extended WPF Toolkit binaries:
 
-1.  Install .NET Framework 4.0\.
+1.  Install .NET Framework 4.0\(or .NET 5/6).
 2.  Download the ExtendedWPFToolkit_Binaries
 3.  Unblock the ZIP file.
     1.  Right-click ExtendedWPFToolkit_Binaries.zip -> Properties -> Unblock
