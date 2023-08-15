@@ -52,7 +52,7 @@
 <td>&nbsp;Toolkit version</td>
 <td style="text-align: center;">v4.5.1</td>
 <td style="text-align: center;">v4.5.1</td>
-<td style="text-align: center;">2022 v1</td>
+<td style="text-align: center;">23.1</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
