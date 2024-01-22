@@ -1,6 +1,6 @@
-## <a id="Community451"></a>v4.5.1
+## <a id="Community460"></a>v4.6.0
 
-_Released August 15, 2023._
+_Released January 22, 2024._
 
 **7 bug fixes and improvements**
 
