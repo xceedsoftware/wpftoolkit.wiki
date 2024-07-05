@@ -542,6 +542,21 @@ _Released to registered users of the Plus Edition on January 22, 2024._
 * In NumericUpDowns, the incrementation related to the ValuedChanged event that is triggered by clicking on a Spinner control is now done before the Spinned event is raised.
 * In Wizard, using a DataTrigger in a Style in order to set the CurrentPage property will now update this CurrentPage property properly.
 
+## <a id="Plus461"></a>v4.6.1 Plus Edition
+
+_Released to registered users of the Plus Edition on March 4, 2024._
+
+**8 improvements and bug fixes**
+
+* All the assemblies which used to contain "NET5" in their name no longer do so. They are now named in the same manner as their NET Framework equivalent, but are put into their own folder. The use of generic names is a decision that was made in order to avoid having to rename files each time that Microsoft changes the NET technology; this means that these assemblies can now be used with NET5 as well as all subsequent versions of the NET technology that Xceed will support.
+* Floating a LayoutElement when AvalonDock is used under a different application domain no longer causes AvalonDock to crash.
+* In DateTimePicker, having multiple DateTimePicker will no longer create memory leaks.
+* In PropertyGrid, creating a binding on the PropertyDefinitions property no longer displays an empty PropertyGrid when that PropertyGrid is located inside a DataTemplate.
+* In PropertyGrid, a Property of the IList<> type will now use the PrimitiveTypeCollectionEditor instead of the CollectionEditor.
+* In TimeSpanUpDown, setting properties when the control is located inside a DataTemplate no longer results in an empty TimeSpanUpDown.
+* In Wizard, the error validation process is now re-evaluated on every change of the WizardPage.
+* In DataGrid, the Columns’ PreviousVisibleColumn property no longer triggers an exception.
+
 
 We hope you love this release and decide to support the project by getting a license to Xceed Toolkit Plus for WPF.
 -- Xceed Team
