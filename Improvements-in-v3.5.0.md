@@ -611,7 +611,7 @@ _Released to registered users of the Plus Edition on April 28, 2025._
 
 _Released to registered users of the Plus Edition on September 9, 2025._
 
-**17 improvements and bug fixes**
+**27 improvements and bug fixes**
 
 * Xceed.Wpf.DataGrid.dll has been renamed to Xceed.Wpf.DataGrid.Toolkit.dll, which now makes it possible to create an app using similarly-named controls taken from both this Toolkit & the full version of Xceed’s Datagrid without encountering any problems due to the way the assemblies are named. This is a breaking change.
 * A new converter class, called CornerRadiusToUnderlineMarginConverter, is now used to adapt the underline to text-based inputs.
