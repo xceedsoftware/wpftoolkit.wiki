@@ -18,7 +18,7 @@
 <td style="text-align: center;">
 <p><a href="https://xceed.com/xceed-toolkit-plus-for-wpf"><strong><br /> Plus<br /> </strong><strong>Edition</strong></a></p>
 </td>
-<td style="text-align: center;"><a title="Xceed Business Suite for WPF" href="https://xceed.com/xceed-business-suite-for-wpf/"><strong>Xceed<br /> Business </strong><br /> <strong>Suite</strong></a></td>
+<td style="text-align: center;"><a title="Xceed Business Suite for WPF" href="https://xceed.com/products/suite/business-suite/"><strong>Xceed<br /> Business </strong><br /> <strong>Suite</strong></a></td>
 </tr>
 <tr>
 <td><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong></td>
