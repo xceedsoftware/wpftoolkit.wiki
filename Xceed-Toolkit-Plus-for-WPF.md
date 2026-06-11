@@ -50,9 +50,9 @@
 </tr>
 <tr>
 <td>&nbsp;Toolkit version</td>
-<td style="text-align: center;">v4.6.0</td>
-<td style="text-align: center;">v4.6.0</td>
-<td style="text-align: center;">23.2</td>
+<td style="text-align: center;">v5.1.0</td>
+<td style="text-align: center;">v5.1.0</td>
+<td style="text-align: center;">26.1</td>
 </tr>
 <tr>
 <td>&nbsp;2D layouts and panels</td>
