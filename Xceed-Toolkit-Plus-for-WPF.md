@@ -16,7 +16,7 @@
 <p><strong><br />Extended<br /> </strong><strong>WPF Toolkit<br /> (for non-<br />commercial use)</strong></p>
 </td>
 <td style="text-align: center;">
-<p><a href="https://xceed.com/xceed-toolkit-plus-for-wpf"><strong><br /> Plus<br /> </strong><strong>Edition</strong></a></p>
+<p><a href="https://xceed.com/products/wpf/toolkit-plus-for-wpf/"><strong><br /> Plus<br /> </strong><strong>Edition</strong></a></p>
 </td>
 <td style="text-align: center;"><a title="Xceed Business Suite for WPF" href="https://xceed.com/products/suite/business-suite/"><strong>Xceed<br /> Business </strong><br /> <strong>Suite</strong></a></td>
 </tr>
