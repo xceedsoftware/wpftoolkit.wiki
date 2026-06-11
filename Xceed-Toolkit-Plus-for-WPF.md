@@ -34,7 +34,7 @@
 <td>&nbsp;</td>
 <td style="text-align: center;">&nbsp;</td>
 <td style="text-align: center;"><a title="Buy Xceed Toolkit Plus for WPF now" href="https://xceed.com/product/xceed-toolkit-plus-for-wpf">buy now</a></td>
-<td style="text-align: center;"><a title="Buy Xceed Business Suite for WPF now" href="https://xceed.com/product/xceed-business-suite-for-wpf/">buy now</a></td>
+<td style="text-align: center;"><a title="Buy Xceed Business Suite for WPF now" href="https://xceed.com/products/suite/business-suite/">buy now</a></td>
 </tr>
 <tr>
 <td><strong>&nbsp;General features &nbsp; &nbsp;&nbsp;</strong></td>
